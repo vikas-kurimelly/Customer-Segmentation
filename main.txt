@@ -1,0 +1,18 @@
+Cluster Separation: The plot shows a reasonable degree of separation between the clusters. 
+While there's some overlap, we can see distinct groups forming. 
+This suggests that K-Means has identified somewhat distinct segments within the customer data.
+
+Cluster 0 (Purple): This cluster appears to be somewhat central and might represent customers with 
+more {{{{{{moderate spending and income levels.}}}}}}
+
+Cluster 1 (Red): This cluster is located in the upper right quadrant, possibly indicating customers 
+with high values in both PCA components, which could translate to {{{{{high spending and income.}}}}}
+
+Cluster 2 (Blue): Located in the lower left, this cluster might represent customers with lower values
+in both principal components, potentially corresponding to {{{{{{lower spending and income.}}}}}}
+
+Cluster 3 (Green): Located towards the right, this cluster might represent customers with high PCA1
+values, which, depending on the feature mapping, could mean {{{{{{{{{high spending or income.}}}}}}}}}
+
+Cluster 4 (Brown): Located towards the top, this cluster might represent customers with high PCA2 
+values, which could mean something else depending on the {{{{{{feature mapping.}}}}}}
